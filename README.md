@@ -15,10 +15,11 @@ have explicit authorization to test.
 
 ## Prerequisites
 
-Before attempting this problem, complete the **Injection** lesson set in
+First, you have to understand [SQL Injection](https://textbook.cs161.org/web/sqli.html), [Cross-Site Scripting (XSS)](https://textbook.cs161.org/web/xss.html) and [Cross-Site Request Forgery (CSRF)](https://textbook.cs161.org/web/csrf.html). Please read through the provided material.
+
+Then, before attempting this problem, complete the **Injection** lesson set in
 [OWASP WebGoat](https://owasp.org/www-project-webgoat/). That's where
-you'll learn the mechanics of SQL injection (string concatenation,
-boolean-based bypasses, `UNION`-based extraction). This lab is where you
+you'll learn the mechanics of SQL injection and XSS. This problem is where you
 apply that against a realistic, full application instead of an isolated
 lesson.
 
@@ -201,4 +202,5 @@ you verify a payload fires correctly for a logged-in viewer in general
   repo (see `.gitignore`) — that's the one piece of data you actually
   have to go get yourself.
 - No solutions or walkthroughs are provided here.
+
 
