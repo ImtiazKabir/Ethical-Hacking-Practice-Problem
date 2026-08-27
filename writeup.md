@@ -1,4 +1,4 @@
-# Attack Writeup: From SQL Injection to Stored XSS → CSRF
+# [Attack Writeup: From SQL Injection to Stored XSS → CSRF](https://youtu.be/h7guJwS_fFU)
 
 > **Spoiler warning.** This is a full solution walkthrough for both lab
 > tasks. If you haven't attempted the tasks yourself yet, stop here and
