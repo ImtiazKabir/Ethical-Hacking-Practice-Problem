@@ -6,7 +6,7 @@ services:
     tmpfs:
       - /var/lib/mysql
     volumes:
-      - ./mysql-init:/docker-entrypoint-initdb.d:ro
+      - ./mysql-init:/docker-entrypoint-initdb.d:z
     healthcheck:
       test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-prootpassword"]
       interval: 5s
